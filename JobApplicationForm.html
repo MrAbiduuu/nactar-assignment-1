@@ -1,0 +1,394 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Job Application Form</title>
+  </head>
+
+  <body style="background-color: #f1f5f9; margin: 0; padding: 30px">
+    <div
+      style="
+        max-width: 750px;
+        margin: auto;
+        background-color: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <div
+        style="
+          text-align: center;
+          background: url(image.png);
+          background-color: #1e293b;
+          color: white;
+          padding: 25px;
+          border-radius: 10px;
+          margin-bottom: 25px;
+        "
+      >
+        <h1 style="margin: 0; font-size: 28px">Job Application Form</h1>
+
+        <p
+          style="margin-bottom: 0; color: #c9c9c9; background-color: #3d547972"
+        >
+          Join Hireloop Team – Apply for Your Dream Job
+        </p>
+      </div>
+
+      <form>
+        <h2
+          style="
+            color: #1e293b;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+          "
+        >
+          Personal Information
+        </h2>
+
+        <label>Full Name:</label><br />
+        <input
+          type="text"
+          name="fullName"
+          placeholder="Enter your full name"
+          required
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Email Address:</label><br />
+        <input
+          type="email"
+          name="email"
+          placeholder="example@gmail.com"
+          required
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Phone Number:</label><br />
+        <input
+          type="tel"
+          name="phone"
+          placeholder="Enter your phone number"
+          required
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Date of Birth:</label><br />
+        <input
+          type="date"
+          name="dob"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Gender:</label><br />
+        <input type="radio" name="gender" value="Male" /> Male
+        <input type="radio" name="gender" value="Female" /> Female
+        <input type="radio" name="gender" value="Other" /> Other <br /><br />
+
+        <label>Present Address:</label><br />
+        <textarea
+          name="address"
+          rows="3"
+          placeholder="Enter your present address"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        ></textarea
+        ><br />
+
+        <h2
+          style="
+            color: #1e293b;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+          "
+        >
+          Job Details
+        </h2>
+
+        <label>Position Applying For:</label><br />
+        <select
+          name="position"
+          required
+          style="
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        >
+          <option value="">Select a position</option>
+          <option>Web Developer</option>
+          <option>Software Engineer</option>
+          <option>UI/UX Designer</option>
+          <option>Graphic Designer</option>
+          <option>Digital Marketing Executive</option>
+          <option>Data Analyst</option></select
+        ><br />
+
+        <label>Employment Type:</label><br />
+        <input type="radio" name="employment" value="Full Time" /> Full Time
+        <input type="radio" name="employment" value="Part Time" /> Part Time
+        <input type="radio" name="employment" value="Internship" /> Internship
+        <br /><br />
+
+        <label>Expected Salary (BDT):</label><br />
+        <input
+          type="number"
+          name="salary"
+          placeholder="Enter expected salary"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Available Starting Date:</label><br />
+        <input
+          type="date"
+          name="startDate"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <h2
+          style="
+            color: #1e293b;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+          "
+        >
+          Educational Background
+        </h2>
+
+        <label>Highest Education Level:</label><br />
+        <select
+          name="education"
+          style="
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        >
+          <option value="">Select education level</option>
+          <option>High School</option>
+          <option>Diploma</option>
+          <option>Bachelor's Degree</option>
+          <option>Master's Degree</option>
+          <option>PhD</option>
+          <option>Other</option></select
+        ><br />
+
+        <label>Institution Name:</label><br />
+        <input
+          type="text"
+          name="institution"
+          placeholder="Enter institution name"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Passing Year:</label><br />
+        <input
+          type="number"
+          name="passingYear"
+          placeholder="e.g. 2024"
+          min="1950"
+          max="2100"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <h2
+          style="
+            color: #1e293b;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+          "
+        >
+          Work Experience
+        </h2>
+
+        <label>Do you have previous work experience?</label><br />
+        <input type="radio" name="experience" value="Yes" /> Yes
+        <input type="radio" name="experience" value="No" /> No <br /><br />
+
+        <label>Previous Company Name:</label><br />
+        <input
+          type="text"
+          name="company"
+          placeholder="Enter company name"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Years of Experience:</label><br />
+        <input
+          type="number"
+          name="years"
+          min="0"
+          placeholder="Enter years of experience"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Skills:</label><br />
+        <input type="checkbox" name="skills" value="HTML" /> HTML
+        <input type="checkbox" name="skills" value="CSS" /> CSS
+        <input type="checkbox" name="skills" value="JavaScript" /> JavaScript
+        <input type="checkbox" name="skills" value="Python" /> Python
+        <input type="checkbox" name="skills" value="Communication" />
+        Communication <br /><br />
+
+        <!-- Documents -->
+
+        <h2
+          style="
+            color: #1e293b;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+          "
+        >
+          Documents & Additional Information
+        </h2>
+
+        <label>Upload Your CV / Resume:</label><br />
+        <input
+          type="file"
+          name="resume"
+          accept=".pdf,.doc,.docx"
+          required
+          style="margin: 10px 0 20px"
+        /><br />
+
+        <label>Portfolio / LinkedIn URL:</label><br />
+        <input
+          type="url"
+          name="portfolio"
+          placeholder="https://example.com"
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        /><br />
+
+        <label>Why should we hire you?</label><br />
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Write something about yourself..."
+          style="
+            width: 97%;
+            padding: 12px;
+            margin: 8px 0 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+          "
+        ></textarea
+        ><br />
+
+        <!-- Agreement -->
+
+        <input type="checkbox" name="agreement" required />
+        I confirm that the information provided is accurate.
+
+        <br /><br />
+
+        <div style="text-align: center">
+          <button
+            type="submit"
+            style="
+              background-color: #2563eb;
+              color: white;
+              padding: 13px 35px;
+              border: none;
+              border-radius: 6px;
+              font-size: 16px;
+              cursor: pointer;
+            "
+          >
+            Submit Application
+          </button>
+
+          <button
+            type="reset"
+            style="
+              background-color: #64748b;
+              color: white;
+              padding: 13px 35px;
+              border: none;
+              border-radius: 6px;
+              font-size: 16px;
+              cursor: pointer;
+              margin-left: 10px;
+            "
+          >
+            Reset Form
+          </button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
